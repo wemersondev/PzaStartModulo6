@@ -1,0 +1,3 @@
+﻿using PZAStartExercicios;
+
+ExercicioOitoSomaContigua.Executar();
